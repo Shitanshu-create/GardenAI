@@ -1,0 +1,21 @@
+.button{
+    border: none;
+    outline: none;
+    padding-inline: 1vw;
+    padding-block: 1vw;
+    border-radius: .75vw;
+    cursor: pointer;
+
+    transition: all .3s ease-in-out;
+
+    &.primary-btn{
+        background-color: rgb(204, 26, 53);
+        color: whitesmoke;
+        font-size: 1vw;
+        font-weight: bold;
+    }
+
+    &:active{
+        transform: scale(1.1);
+    }
+}

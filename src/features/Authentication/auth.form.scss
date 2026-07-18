@@ -1,0 +1,66 @@
+main {
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+    .form-container {
+        width: 20vw;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 1vw;
+
+        h1 {
+            font-size: 2.5vw;
+            color: rgb(211, 113, 113);
+            font-weight: 600;
+            text-align: center;
+        } 
+
+        .login-form, .register-form {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 1.5vw;
+
+
+            .input-group {
+                display: flex;
+                flex-direction: column;
+                gap: 0.5vw;
+
+                input {
+                    padding: 0.5vw;
+                    width: 20vw;
+                    border-radius: 0.5vw;
+                    border: 1px solid rgb(211, 113, 113);
+                    background-color: transparent;
+                }
+
+            }
+
+            .button {
+                width: 100%;
+            }
+
+        }
+
+        p{
+            font-size: 1vw;
+            font-weight: 500;
+        }
+
+        a{
+            font-size: 1vw;
+            font-weight: 500;
+            color: rgb(211, 113, 113);
+            text-decoration: none;
+        }
+    }
+
+}
